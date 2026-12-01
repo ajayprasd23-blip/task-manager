@@ -1,0 +1,153 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    padding: 30px;
+}
+
+.container {
+    max-width: 700px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+h1 {
+    text-align: center;
+    color: #4338ca;
+    margin-bottom: 25px;
+}
+
+.task-input {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.task-input input {
+    flex: 1;
+    padding: 13px;
+    border: 2px solid #ddd6fe;
+    border-radius: 8px;
+    outline: none;
+}
+
+.task-input input:focus {
+    border-color: #7c3aed;
+}
+
+button {
+    padding: 11px 16px;
+    border: none;
+    border-radius: 7px;
+    background: #6366f1;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #4338ca;
+    transform: translateY(-2px);
+}
+
+.statistics {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.statistics p {
+    background: #ede9fe;
+    color: #5b21b6;
+    padding: 15px;
+    border-radius: 8px;
+    flex: 1;
+    text-align: center;
+    font-weight: bold;
+}
+
+.filters {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.filters button {
+    flex: 1;
+}
+
+#taskList {
+    list-style: none;
+}
+
+#taskList li {
+    background: #f5f3ff;
+    padding: 14px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.quote-section {
+    margin-top: 30px;
+    padding: 22px;
+    background: linear-gradient(135deg, #ede9fe, #dbeafe);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.quote-section h2 {
+    color: #5b21b6;
+    margin-bottom: 12px;
+}
+
+#quoteText {
+    color: #333;
+    font-style: italic;
+    line-height: 1.6;
+}
+
+#quoteAuthor {
+    margin-top: 10px;
+    color: #6366f1;
+    font-weight: bold;
+}
+
+@media (max-width: 500px) {
+    body {
+        padding: 12px;
+    }
+
+    .container {
+        padding: 18px;
+        margin: 15px auto;
+    }
+
+    .statistics {
+        flex-direction: column;
+    }
+
+    .task-input {
+        flex-direction: column;
+    }
+
+    .filters {
+        flex-wrap: wrap;
+    }
+}
